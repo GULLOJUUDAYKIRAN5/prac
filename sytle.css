@@ -1,0 +1,27 @@
+body{
+    background-color: aqua;
+}
+#name
+{
+  background-color: brown;
+}
+h1{
+    background-color: bisque;
+}
+p{
+    background-color: yellow;
+}
+.age
+{
+    background-color: blueviolet;
+    border-radius:25px;
+}
+.ages
+{
+    background-color: rgb(43, 226, 159);
+    
+}
+#hello{
+    background-color: black;
+    border: 50px;
+}

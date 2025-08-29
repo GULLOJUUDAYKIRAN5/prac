@@ -1,0 +1,20 @@
+let x=prompt("enter any string");
+y=x.toUpperCase();
+console.log(y);
+x=y.toLowerCase();
+console.log(x);
+y=x.slice(2,3);
+console.log(y);
+z=x.concat(y);
+console.log(z);
+p=x.replace('k','hi');
+console.log(p);
+i=x.charAt(3);
+console.log(i);
+let a=prompt('enter the name');
+x=a.length;
+b='@';
+b=b.concat(a);
+z=b.concat(x);
+console.log(z);
+
